@@ -1,0 +1,1 @@
+Trusted local operator only. Loopback and origin restrictions limit exposure. H2 files and downloaded reports are plaintext. Use synthetic examples only.

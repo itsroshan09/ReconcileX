@@ -1,0 +1,1 @@
+Trim references, preserve zeros. Unique equal reference plus amount, name and date within three days confirms. Offer remaining equal amounts or names for review. One whole receipt per decision. Reject fractional paise.

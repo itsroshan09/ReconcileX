@@ -1,0 +1,1 @@
+GET /api lists snapshots. POST /api accepts JSON with id, rev and body. Revision zero inserts. Stale writes return 409. Reject cross-origin writes and oversized input.

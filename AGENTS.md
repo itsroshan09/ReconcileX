@@ -1,0 +1,1 @@
+Keep Spring storage behind /api and matching in pure browser modules. Run node --test frontend/*.test.mjs and mvn verify before release. Validate integer paise and never spend a receipt twice. Require a conflict regression before changing automatic decisions. Commit focused changes with synthetic fixtures only. Keep logs outside Git and boot every archive from an empty folder.
