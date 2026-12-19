@@ -1,0 +1,1 @@
+Zero reused receipts across 100 seeded runs. No auto-confirmation of repeated references. A fresh Java installation can run the demo without a network.

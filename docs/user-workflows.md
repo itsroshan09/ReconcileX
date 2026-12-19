@@ -1,0 +1,1 @@
+Treasurer previews two files, checks claim collisions and asks for evidence. A freelancer can assign successive instalments and print the residual. Keep refunds visible separately.

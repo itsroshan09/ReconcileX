@@ -1,0 +1,1 @@
+Offline INR matching with explainable proposals, persistent isolated decisions, reversible review and CSV reporting. No bank access or money movement.
