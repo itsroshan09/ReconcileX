@@ -1,0 +1,10 @@
+id,name,amount,date,ref
+B1,Kabir Studio,1250,2026-12-10,008
+B2,Mira Studio,1250,2026-12-10,007
+B3,Dev Studio,1250,2026-12-10,009
+B4,Tara Studio,1150,2026-12-10,
+B5,Tara Studio,1350,2026-12-10,
+B6,Ira Studio,1300,2026-12-10,011
+B7,Guest,120,2026-12-10,099
+B8,Guest,-120,2026-12-10,099
+B9,Neel Studio,1250,2026-12-10,010

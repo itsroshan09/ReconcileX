@@ -1,0 +1,1 @@
+The festival collision drove the acceptance criteria and snapshot design. Node tests preceded the rule module. A real Edge run exposed the spreadsheet guard corrupting negative refunds. The regression now covers numeric signs and formula text. A clean archive run checked restart and undo. CI repeats the local build on pushes and pull requests.

@@ -1,0 +1,26 @@
+name: Verify
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+          cache: maven
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: npx --yes prettier@3.6.2 --check frontend
+      - shell: pwsh
+        run: |
+          ./scripts/build.ps1
+          ./scripts/verify.ps1
+      - uses: actions/upload-artifact@v4
+        with:
+          name: runnable
+          path: target/*.zip

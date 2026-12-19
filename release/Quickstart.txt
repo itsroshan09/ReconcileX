@@ -1,0 +1,7 @@
+ReconcileX 1.0.0 | Initial release
+Extract to a writable folder. Install Java 21. Run start.cmd or sh start.sh.
+Alternatively run java -jar reconcilex-1.0.0.jar
+Visit http://127.0.0.1:8080/ then Try the Demo. Stop with Ctrl+C.
+Local data/ stores unencrypted H2 sessions. Do not expose the port.
+CSV only. E files are expected, T files are transactions. Negative credits are reported separately.
+Includes matching, manual allocations, undo, CSV reports and a labelled comparison lab.

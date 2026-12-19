@@ -18,7 +18,11 @@ public class App {
         app.setDefaultProperties(Map.of("server.address","127.0.0.1",
             "spring.datasource.url","jdbc:h2:file:./data/ledger",
             "spring.main.banner-mode","off"));
-        app.run(args);
+        var context = app.run(args);
+        if (Arrays.asList(args).contains("--stop-on-input")) {
+            try { System.in.read(); } catch (java.io.IOException ignored) {}
+            context.close();
+        }
     }
 
     private final JdbcTemplate db;
