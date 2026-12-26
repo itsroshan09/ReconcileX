@@ -14,6 +14,16 @@ Choose Try the Demo. Inspect 04 and compare its reference with 03. Check the [wa
 
 Only a unique nonempty reference with equal amount, matching name and date within three days confirms automatically. Split and excess payments need review. [Scoring](docs/matching-algorithm.md) describes the shortlist. Reports use integer paise.
 
+## Follow a disputed payment through the code
+
+| Stage | Implementation |
+| --- | --- |
+| Parse and compare | [core.mjs](frontend/core.mjs) parses CSV, converts amounts to integer paise and compares candidate records. |
+| Apply a decision | The same module replays review events and rejects conflicting allocations. [Core tests](frontend/core.test.mjs) cover split payments, reuse and undo. |
+| Save a session | [App.java](src/main/java/rx/App.java) exposes GET and POST on `/api` and stores session IDs, revisions and document bodies in H2. |
+
+To inspect the matching rules independently of the web server, run `node --test frontend/core.test.mjs` from the repository root.
+
 ## Engineering
 
 ![Architecture](docs/architecture.svg)
